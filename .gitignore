@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local WB data
+data/
+session.json
+*.sqlite3
+*.sqlite3-*

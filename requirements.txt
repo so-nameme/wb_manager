@@ -1,0 +1,2 @@
+requests>=2.32,<3
+PySide6-Essentials>=6.6,<7
